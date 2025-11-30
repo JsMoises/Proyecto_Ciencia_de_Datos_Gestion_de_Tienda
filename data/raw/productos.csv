@@ -1,0 +1,25 @@
+id,nombre,precio,stock,categoria
+1,Aceite Motor 5W-30,35.99,0,Aceites
+2,Aceite Motor 10W-40,32.5,44,Aceites
+3,Aceite Transmisión ATF,28.99,29,Aceites
+4,Grasa Multipropósito,12.5,60,Aceites
+5,Filtro Aceite Motor,15.99,75,Filtros
+6,Filtro Aire Cabina,22.5,48,Filtros
+7,Filtro Aire Motor,18.99,53,Filtros
+8,Filtro Combustible,24.99,40,Filtros
+9,Batería 12V 60Ah,89.99,14,Baterías
+10,Batería 12V 75Ah,105.5,12,Baterías
+11,Batería 12V 100Ah,129.99,8,Baterías
+12,Pastillas Freno Delanteras,45.99,32,Frenos
+13,Pastillas Freno Traseras,38.5,29,Frenos
+14,Pastillas Freno Premium,62.99,20,Frenos
+15,Neumático 185/65 R14,85.0,9,Neumáticos
+16,Neumático 195/55 R16,95.5,8,Neumáticos
+17,Neumático 205/55 R17,110.99,6,Neumáticos
+18,Correa de Distribución,55.99,25,Correas
+19,Correa de Serpentín,32.5,30,Correas
+20,Banda de Alternador,28.99,35,Correas
+21,Disco de Freno Delantero,62.99,20,Frenos
+22,Disco de Freno Trasero,52.5,22,Frenos
+23,Refrigerante Motor,18.99,49,Líquidos
+24,Líquido Frenos DOT 4,22.5,0,Líquidos

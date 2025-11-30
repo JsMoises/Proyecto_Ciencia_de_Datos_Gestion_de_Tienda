@@ -1,0 +1,6 @@
+cliente_id,recency_days,frequency,monetary,avg_ticket,days_active,avg_days_between_purchases,R_score,F_score,M_score,RFM_score,segment,id,nombre,email
+1,27,6,305.077,50.84616666666667,18,3.6,3,5,4,4.0,Loyal_Customers,0,,
+2,45,3,89.47,29.823333333333334,0,0.0,2,2,2,2.0,At_Risk,1,Carlos Martínez,carlos.martinez@taller.com
+3,24,5,357.315,71.463,21,5.25,4,4,5,4.333333333333333,Champions,2,Juan López Taller,juan.lopez@taller.com
+4,9,4,170.315,42.57875,36,12.0,5,3,3,3.6666666666666665,Loyal_Customers,3,José García Mecánico,jose.garcia@taller.com
+5,9,1,35.99,35.99,0,0.0,5,1,1,2.3333333333333335,Other,4,Manuel Rodríguez,manuel.rodriguez@taller.com

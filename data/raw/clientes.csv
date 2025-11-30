@@ -1,0 +1,6 @@
+id,nombre,email,telefono,is_casual,compras_totales
+1,Carlos Martínez,carlos.martinez@taller.com,555-0101,0,6
+2,Juan López Taller,juan.lopez@taller.com,555-0102,0,3
+3,José García Mecánico,jose.garcia@taller.com,555-0103,0,5
+4,Manuel Rodríguez,manuel.rodriguez@taller.com,555-0104,0,4
+5,Test Quick,test.quick@example.com,123,0,1

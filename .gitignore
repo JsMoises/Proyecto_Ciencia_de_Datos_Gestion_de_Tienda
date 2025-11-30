@@ -1,0 +1,51 @@
+# Entorno virtual
+entorno/
+venv/
+ENV/
+env/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Base de datos
+*.db
+*.sqlite
+*.sqlite3
+
+# Reportes generados
+reporte_*.pdf
+reporte_*.xlsx
+*.pdf
+*.xlsx
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+.jupyter/
+
+# Datos procesados (opcional - si prefieres subirlos, comentar esta línea)
+# data/processed/
+
+# Archivo de configuración local
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# Sistema de archivos
+Thumbs.db
